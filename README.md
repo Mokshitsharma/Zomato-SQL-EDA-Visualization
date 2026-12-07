@@ -36,8 +36,8 @@ Visual insights created with Python (Pandas, Seaborn, Matplotlib).
 - VS Code + Jupyter Notebook
 
 ## Sample Visuals
-![Top Cities](visuals/top_cities.png)
-![Country Cost](visuals/country_cost.png)
+![Ratings with and without online delivery](online_delivery_rating.png)
+![Average cost by country](country_cost.png)
 
 ## Architecture
 
