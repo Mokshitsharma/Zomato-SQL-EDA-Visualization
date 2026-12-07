@@ -9,6 +9,11 @@
 
 </div>
 
+## Problem statement
+
+Restaurant owners and food-delivery teams want to know which cities and cuisines do well, how price relates
+to rating, and whether online delivery and table booking actually help.
+
 ## ✨ Highlights
 
 - About 9,500 restaurants in 15 countries
@@ -34,6 +39,33 @@ Visual insights created with Python (Pandas, Seaborn, Matplotlib).
 ![Top Cities](visuals/top_cities.png)
 ![Country Cost](visuals/country_cost.png)
 
+## Architecture
+
+```
+zomato.csv -> SQLite (zomato.db) -> SQL queries (joins, CTEs, window functions) in main.ipynb
+  -> pandas -> Seaborn / Matplotlib charts (PNG)
+```
+
+## Setup
+
+```bash
+pip install -r requirements.txt jupyter
+jupyter notebook main.ipynb
+```
+
+## Results
+
+- City rankings, cuisine trends and rating/cost patterns across about 9,500 restaurants in 15 countries.
+- Charts comparing average cost by country and ratings with and without online delivery.
+
+## Limitations and future work
+
+- The dataset is a public snapshot, not live data.
+- Add a Power BI or Streamlit dashboard on top of the SQL views.
+
+
 ---
 
 <div align="center"><sub>Built by <a href="https://github.com/Mokshitsharma">Mokshit Sharma</a> · <a href="https://mokshitsharma27.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/mokshit-sharma-75b5ab305">LinkedIn</a></sub></div>
+
+<!-- 8-layer -->
